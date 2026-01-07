@@ -168,55 +168,6 @@ ERP_API_URL=https://api.erp.com
 - Auditoria completa
 - Validação de dados
 
-## 🚀 Deploy em Produção
-
-### Para ambiente de produção:
-
-1. **Configurar servidor web:**
-```bash
-# Usando Gunicorn
-pip install gunicorn
-gunicorn -w 4 -b 0.0.0.0:5000 app:app
-```
-
-2. **Configurar proxy reverso (Nginx):**
-```nginx
-server {
-    listen 80;
-    server_name seu-dominio.com;
-    
-    location / {
-        proxy_pass http://127.0.0.1:5000;
-        proxy_set_header Host $host;
-        proxy_set_header X-Real-IP $remote_addr;
-    }
-}
-```
-
-3. **Configurar SSL (HTTPS):**
-```bash
-# Usando Let's Encrypt
-sudo certbot --nginx -d seu-dominio.com
-```
-
-## 🤝 Contribuição
-
-1. Faça um fork do projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. Push para a branch (`git push origin feature/AmazingFeature`)
-5. Abra um Pull Request
-
-## 📝 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalhes.
-
-## 📞 Suporte
-
-Para suporte e dúvidas:
-- Abra uma issue no GitHub
-- Entre em contato: seu-email@exemplo.com
-
 ## 🎉 Agradecimentos
 
 - Flask Framework
@@ -227,5 +178,3 @@ Para suporte e dúvidas:
 ---
 
 **Desenvolvido com ❤️ para facilitar a conciliação bancária**
-
-*Versão: 1.0 | Data: Agosto 2025* 
