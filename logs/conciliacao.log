@@ -1,0 +1,76 @@
+2025-08-29 16:35:59,413 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://172.16.43.25:5000
+2025-08-29 16:35:59,414 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-29 16:35:59,416 - werkzeug - INFO -  * Restarting with stat
+2025-08-29 16:36:00,476 - werkzeug - WARNING -  * Debugger is active!
+2025-08-29 16:36:00,477 - werkzeug - INFO -  * Debugger PIN: 394-551-152
+2025-08-29 17:04:12,931 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:12] "[32mGET / HTTP/1.1[0m" 302 -
+2025-08-29 17:04:13,030 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:13] "GET /login HTTP/1.1" 200 -
+2025-08-29 17:04:13,590 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-29 17:04:16,499 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:16] "POST /login HTTP/1.1" 200 -
+2025-08-29 17:04:17,595 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:17] "GET / HTTP/1.1" 200 -
+2025-08-29 17:04:17,716 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:17] "GET /api/extratos HTTP/1.1" 200 -
+2025-08-29 17:04:17,732 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:17] "GET /api/conciliacoes HTTP/1.1" 200 -
+2025-08-29 17:04:17,733 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:17] "GET /api/lancamentos HTTP/1.1" 200 -
+2025-08-29 17:04:17,739 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:17] "GET /api/divergencias HTTP/1.1" 200 -
+2025-08-29 17:04:17,741 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:17] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:04:27,472 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:04:27] "GET /api/relatorios/consolidado?data_inicio=2025-08-26&data_fim=2025-08-29 HTTP/1.1" 200 -
+2025-08-29 17:12:38,728 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:12:38] "GET / HTTP/1.1" 200 -
+2025-08-29 17:12:39,227 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:12:39] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:13:10,203 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:13:10] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-08-29 17:13:10,206 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:13:10] "GET /login HTTP/1.1" 200 -
+2025-08-29 17:13:12,420 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:13:12] "GET /login HTTP/1.1" 200 -
+2025-08-29 17:13:13,529 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:13:13] "GET /login HTTP/1.1" 200 -
+2025-08-29 17:13:14,961 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:13:14] "POST /login HTTP/1.1" 200 -
+2025-08-29 17:13:15,983 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:13:15] "GET / HTTP/1.1" 200 -
+2025-08-29 17:13:16,010 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:13:16] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:18:14,567 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:18:14] "GET / HTTP/1.1" 200 -
+2025-08-29 17:18:14,624 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:18:14] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:32:37,421 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:32:37] "GET / HTTP/1.1" 200 -
+2025-08-29 17:32:37,478 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:32:37] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:32:39,133 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:32:39] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-08-29 17:32:39,138 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:32:39] "GET /login HTTP/1.1" 200 -
+2025-08-29 17:32:43,593 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:32:43] "POST /login HTTP/1.1" 200 -
+2025-08-29 17:32:44,618 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:32:44] "GET / HTTP/1.1" 200 -
+2025-08-29 17:32:44,641 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:32:44] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:33:00,400 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:33:00] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-08-29 17:33:00,407 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:33:00] "GET /login HTTP/1.1" 200 -
+2025-08-29 17:35:58,509 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:35:58] "GET /login HTTP/1.1" 200 -
+2025-08-29 17:36:00,297 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:36:00] "POST /login HTTP/1.1" 200 -
+2025-08-29 17:36:01,325 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:36:01] "GET / HTTP/1.1" 200 -
+2025-08-29 17:36:01,401 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:36:01] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:36:11,020 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:36:11] "POST /api/conciliacao-automatica HTTP/1.1" 200 -
+2025-08-29 17:36:11,028 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:36:11] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:36:27,857 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:36:27] "[33mGET /api/exporta-extratos HTTP/1.1[0m" 404 -
+2025-08-29 17:36:30,288 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:36:30] "[33mGET /api/exporta-lancamentos HTTP/1.1[0m" 404 -
+2025-08-29 17:36:31,344 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:36:31] "[33mGET /api/exporta-conciliacoes HTTP/1.1[0m" 404 -
+2025-08-29 17:38:13,948 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:38:13] "GET / HTTP/1.1" 200 -
+2025-08-29 17:38:13,964 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:38:13] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:41:24,091 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:41:24] "GET / HTTP/1.1" 200 -
+2025-08-29 17:41:24,109 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:41:24] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:47:57,639 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:47:57] "[33mGET /api/exporta-extratos HTTP/1.1[0m" 404 -
+2025-08-29 17:48:01,760 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:48:01] "[33mGET /api/exporta-lancamentos HTTP/1.1[0m" 404 -
+2025-08-29 17:48:02,997 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:48:02] "[33mGET /api/exporta-conciliacoes HTTP/1.1[0m" 404 -
+2025-08-29 17:56:19,460 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:56:19] "GET / HTTP/1.1" 200 -
+2025-08-29 17:56:20,284 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:56:20] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:58:32,817 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:58:32] "GET / HTTP/1.1" 200 -
+2025-08-29 17:58:32,837 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:58:32] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:58:34,509 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:58:34] "GET / HTTP/1.1" 200 -
+2025-08-29 17:58:34,526 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:58:34] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:59:01,194 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:01] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-08-29 17:59:01,199 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:01] "GET /login HTTP/1.1" 200 -
+2025-08-29 17:59:01,244 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-29 17:59:06,274 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:06] "GET /login HTTP/1.1" 200 -
+2025-08-29 17:59:06,777 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:06] "POST /login HTTP/1.1" 200 -
+2025-08-29 17:59:07,809 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:07] "GET / HTTP/1.1" 200 -
+2025-08-29 17:59:07,844 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:07] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:59:45,186 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:45] "GET / HTTP/1.1" 200 -
+2025-08-29 17:59:45,202 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:45] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 17:59:46,719 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:46] "GET / HTTP/1.1" 200 -
+2025-08-29 17:59:46,734 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 17:59:46] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 18:01:50,053 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 18:01:50] "GET / HTTP/1.1" 200 -
+2025-08-29 18:01:50,080 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 18:01:50] "GET /api/estatisticas HTTP/1.1" 200 -
+2025-08-29 18:03:12,875 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 18:03:12] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-08-29 18:03:12,879 - werkzeug - INFO - 127.0.0.1 - - [29/Aug/2025 18:03:12] "GET /login HTTP/1.1" 200 -
